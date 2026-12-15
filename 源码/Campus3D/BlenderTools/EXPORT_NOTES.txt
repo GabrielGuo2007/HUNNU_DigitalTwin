@@ -1,0 +1,11 @@
+=== 2026-11-02 教务办实测补充 ===
+Blender 5.2.3：glTF 导出器为重写后的新架构（io_scene_gltf2/blender/exp/），
+旧参数（export_apply / export_image_format / export_yup）虽被接受，但部分
+材质节点会让导出器在 gather 阶段内部崩溃。已加自动降级：常规参数失败后
+自动改 export_materials=NONE 重试，几何可正常导出。
+
+实测成功案例：石桌.glb（3117 三角面、76MB 含内嵌贴图），
+清单记录 X=396649.6875 Y=3119862.25 Z=44.0。
+
+另确认：bpy.ops.object.select_all 在 Info Log 重复执行的上下文里
+poll() 会失败（context is incorrect），已改用数据层直接操作 select_set。

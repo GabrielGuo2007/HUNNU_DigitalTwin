@@ -1,0 +1,304 @@
+{
+ "presets": [
+  {
+   "key": "01_晴",
+   "name": "晴",
+   "ambient": 44,
+   "shadows": true,
+   "atmos": false,
+   "cloudCover": 0.15,
+   "effect": "None",
+   "note": "阴影开 · 太阳光柱"
+  },
+  {
+   "key": "02_少云",
+   "name": "少云",
+   "ambient": 47,
+   "shadows": true,
+   "atmos": false,
+   "cloudCover": 0.3,
+   "effect": "None",
+   "note": "阴影开 · 淡光柱"
+  },
+  {
+   "key": "03_多云",
+   "name": "多云",
+   "ambient": 52,
+   "shadows": true,
+   "atmos": false,
+   "cloudCover": 0.55,
+   "effect": "None",
+   "note": "阴影开 · 云隙光"
+  },
+  {
+   "key": "04_阴天",
+   "name": "阴天",
+   "ambient": 62,
+   "shadows": true,
+   "atmos": false,
+   "cloudCover": 0.8,
+   "effect": "None",
+   "note": "阴影弱 · 漫射光"
+  },
+  {
+   "key": "05_雾",
+   "name": "雾",
+   "ambient": 74,
+   "shadows": false,
+   "atmos": false,
+   "cloudCover": 0.6,
+   "effect": "None",
+   "note": "阴影关 · 浓雾"
+  },
+  {
+   "key": "06_雨",
+   "name": "雨",
+   "ambient": 70,
+   "shadows": false,
+   "atmos": false,
+   "cloudCover": 0.06,
+   "effect": "Rainy",
+   "precipitation": 0.6,
+   "windSpeed": 18,
+   "windDirection": 60,
+   "cloudBaseElevation": 500,
+   "note": "阴影关 · 原生降雨"
+  }
+ ],
+ "sun": {
+  "baked_azimuth": 229.73,
+  "baked_altitude": 22.29,
+  "arc_start_az": 90.0,
+  "arc_end_az": 270.0,
+  "arc_max_alt": 34.65,
+  "arc_min_alt": 4.0,
+  "t_min": 0.07,
+  "t_max": 0.93,
+  "formula": "az=90+180t ; alt=max(4, 34.65*sin(pi*t))"
+ },
+ "shadow_depth": [
+  {
+   "ambient": 48,
+   "ao": false,
+   "edl": false,
+   "contrast": 0.3589,
+   "lit": 95.37,
+   "shadow": 61.14,
+   "ratio": 0.1914,
+   "px": 35834,
+   "mean": 60.8
+  },
+  {
+   "ambient": 48,
+   "ao": true,
+   "edl": false,
+   "contrast": 0.367,
+   "lit": 94.14,
+   "shadow": 59.59,
+   "ratio": 0.1884,
+   "px": 35268,
+   "mean": 59.63
+  },
+  {
+   "ambient": 48,
+   "ao": false,
+   "edl": true,
+   "contrast": 0.355,
+   "lit": 95.52,
+   "shadow": 61.61,
+   "ratio": 0.1897,
+   "px": 35505,
+   "mean": 60.89
+  },
+  {
+   "ambient": 40,
+   "ao": false,
+   "edl": false,
+   "contrast": 0.4163,
+   "lit": 84.31,
+   "shadow": 49.21,
+   "ratio": 0.248,
+   "px": 46434,
+   "mean": 54.23
+  },
+  {
+   "ambient": 32,
+   "ao": false,
+   "edl": false,
+   "contrast": 0.4893,
+   "lit": 74.7,
+   "shadow": 38.15,
+   "ratio": 0.3029,
+   "px": 56712,
+   "mean": 47.61
+  },
+  {
+   "ambient": 56,
+   "ao": false,
+   "edl": false,
+   "contrast": 0.3122,
+   "lit": 107.55,
+   "shadow": 73.97,
+   "ratio": 0.1303,
+   "px": 24395,
+   "mean": 67.29
+  },
+  {
+   "ambient": 75,
+   "ao": false,
+   "edl": false,
+   "contrast": 0.1682,
+   "lit": 166.92,
+   "shadow": 138.85,
+   "ratio": 0.0123,
+   "px": 3195,
+   "mean": 87.4
+  }
+ ],
+ "sweep": [
+  {
+   "frame": 0,
+   "t": 0.12,
+   "az": 111.6,
+   "alt": 12.76,
+   "dark": 0.5392,
+   "mean": 64.54
+  },
+  {
+   "frame": 1,
+   "t": 0.1647,
+   "az": 119.65,
+   "alt": 17.14,
+   "dark": 0.2469,
+   "mean": 68.5
+  },
+  {
+   "frame": 2,
+   "t": 0.2094,
+   "az": 127.69,
+   "alt": 21.19,
+   "dark": 0.0253,
+   "mean": 72.07
+  },
+  {
+   "frame": 3,
+   "t": 0.2541,
+   "az": 135.74,
+   "alt": 24.82,
+   "dark": 0.0064,
+   "mean": 75.16
+  },
+  {
+   "frame": 4,
+   "t": 0.2988,
+   "az": 143.79,
+   "alt": 27.96,
+   "dark": 0.0049,
+   "mean": 77.72
+  },
+  {
+   "frame": 5,
+   "t": 0.3435,
+   "az": 151.84,
+   "alt": 30.55,
+   "dark": 0.0044,
+   "mean": 79.72
+  },
+  {
+   "frame": 6,
+   "t": 0.3882,
+   "az": 159.88,
+   "alt": 32.54,
+   "dark": 0.0024,
+   "mean": 81.21
+  },
+  {
+   "frame": 7,
+   "t": 0.4329,
+   "az": 167.93,
+   "alt": 33.88,
+   "dark": 0.0025,
+   "mean": 82.22
+  },
+  {
+   "frame": 8,
+   "t": 0.4776,
+   "az": 175.98,
+   "alt": 34.56,
+   "dark": 0.0023,
+   "mean": 82.72
+  },
+  {
+   "frame": 9,
+   "t": 0.5224,
+   "az": 184.02,
+   "alt": 34.56,
+   "dark": 0.0034,
+   "mean": 82.67
+  },
+  {
+   "frame": 10,
+   "t": 0.5671,
+   "az": 192.07,
+   "alt": 33.88,
+   "dark": 0.0061,
+   "mean": 82.05
+  },
+  {
+   "frame": 11,
+   "t": 0.6118,
+   "az": 200.12,
+   "alt": 32.54,
+   "dark": 0.0147,
+   "mean": 80.78
+  },
+  {
+   "frame": 12,
+   "t": 0.6565,
+   "az": 208.16,
+   "alt": 30.55,
+   "dark": 0.0239,
+   "mean": 79.04
+  },
+  {
+   "frame": 13,
+   "t": 0.7012,
+   "az": 216.21,
+   "alt": 27.96,
+   "dark": 0.0515,
+   "mean": 76.36
+  },
+  {
+   "frame": 14,
+   "t": 0.7459,
+   "az": 224.26,
+   "alt": 24.82,
+   "dark": 0.0976,
+   "mean": 72.92
+  },
+  {
+   "frame": 15,
+   "t": 0.7906,
+   "az": 232.31,
+   "alt": 21.19,
+   "dark": 0.1599,
+   "mean": 69.04
+  },
+  {
+   "frame": 16,
+   "t": 0.8353,
+   "az": 240.35,
+   "alt": 17.14,
+   "dark": 0.4203,
+   "mean": 64.53
+  },
+  {
+   "frame": 17,
+   "t": 0.88,
+   "az": 248.4,
+   "alt": 12.76,
+   "dark": 0.7109,
+   "mean": 58.44
+  }
+ ]
+}

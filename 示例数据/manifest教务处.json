@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "campusName": "湖南师范大学",
+  "spatialReferenceWkid": 4547,
+  "generatedAt": "2026-11-04T16:43:24",
+  "generatedBy": "Campus3D BlenderTools",
+  "triangleWarningThreshold": 50000,
+  "models": []
+}

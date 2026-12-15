@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "campusName": "湖南师范大学",
+  "spatialReferenceWkid": 4547,
+  "generatedAt": "2026-11-23T15:47:41",
+  "generatedBy": "Campus3D BlenderTools",
+  "triangleWarningThreshold": 50000,
+  "models": [
+    {
+      "id": "带平台白膜",
+      "name": "带平台白膜",
+      "file": "带平台白膜.glb",
+      "category": "Other",
+      "x": 396649.6875,
+      "y": 3119862.25,
+      "z": 44.0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "floors": 0,
+      "height": 24.545,
+      "triangleCount": 903,
+      "fileSizeBytes": 129252,
+      "buildingCode": "",
+      "note": ""
+    }
+  ]
+}

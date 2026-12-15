@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <NoWarn>CA1416</NoWarn>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SkyDome.ProAddin</RootNamespace>
+    <AssemblyName>SkyDome.ProAddin</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <ArcGISProBin>C:\Program Files\ArcGIS\Pro\bin</ArcGISProBin>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Config.daml" />
+    <Content Include="Images\AddInDesktop16.png" />
+    <Content Include="Images\AddInDesktop32.png" />
+    <Content Include="DarkImages\AddInDesktop16.png" />
+    <Content Include="DarkImages\AddInDesktop32.png" />
+  </ItemGroup>
+
+  <!-- 天气缩略图作为资源嵌进程序集，面板用 pack URI 取 -->
+  <ItemGroup>
+    <Resource Include="Images\w01.png" />
+    <Resource Include="Images\w02.png" />
+    <Resource Include="Images\w03.png" />
+    <Resource Include="Images\w04.png" />
+    <Resource Include="Images\w05.png" />
+    <Resource Include="Images\w06.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ArcGIS.Desktop.Framework">
+      <HintPath>$(ArcGISProBin)\ArcGIS.Desktop.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ArcGIS.Core">
+      <HintPath>$(ArcGISProBin)\ArcGIS.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ArcGIS.Desktop.Core">
+      <HintPath>$(ArcGISProBin)\Extensions\Core\ArcGIS.Desktop.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ArcGIS.Desktop.Mapping">
+      <HintPath>$(ArcGISProBin)\Extensions\Mapping\ArcGIS.Desktop.Mapping.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- MapTool / MapViewKeyEventArgs 在 Extensions 程序集里，不在 Mapping -->
+    <Reference Include="ArcGIS.Desktop.Extensions">
+      <HintPath>$(ArcGISProBin)\Extensions\DesktopExtensions\ArcGIS.Desktop.Extensions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Import Project="$(ArcGISProBin)\Esri.ProApp.SDK.Desktop.targets"
+          Condition="Exists('$(ArcGISProBin)\Esri.ProApp.SDK.Desktop.targets') AND !Exists('Esri.ArcGISPro.Extensions.targets')" />
+</Project>

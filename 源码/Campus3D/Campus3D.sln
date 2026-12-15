@@ -1,0 +1,37 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37824.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Campus3D.Core", "Campus3D.Core\Campus3D.Core.csproj", "{A1B2C3D4-0001-4000-9000-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Campus3D.ProAddin", "Campus3D.ProAddin\Campus3D.ProAddin.csproj", "{A1B2C3D4-0002-4000-9000-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Campus3D.Cli", "Campus3D.Cli\Campus3D.Cli.csproj", "{A1B2C3D4-0003-4000-9000-000000000003}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-0001-4000-9000-000000000001}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0001-4000-9000-000000000001}.Debug|x64.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0001-4000-9000-000000000001}.Release|x64.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0001-4000-9000-000000000001}.Release|x64.Build.0 = Release|Any CPU
+		{A1B2C3D4-0002-4000-9000-000000000002}.Debug|x64.ActiveCfg = Debug|x64
+		{A1B2C3D4-0002-4000-9000-000000000002}.Debug|x64.Build.0 = Debug|x64
+		{A1B2C3D4-0002-4000-9000-000000000002}.Release|x64.ActiveCfg = Release|x64
+		{A1B2C3D4-0002-4000-9000-000000000002}.Release|x64.Build.0 = Release|x64
+		{A1B2C3D4-0003-4000-9000-000000000003}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-0003-4000-9000-000000000003}.Debug|x64.Build.0 = Debug|Any CPU
+		{A1B2C3D4-0003-4000-9000-000000000003}.Release|x64.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-0003-4000-9000-000000000003}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1B2C3D4-0000-4000-9000-000000000000}
+	EndGlobalSection
+EndGlobal

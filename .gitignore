@@ -1,0 +1,32 @@
+# 构建产物
+bin/
+obj/
+*.esriAddinX
+*.user
+*.suo
+.vs/
+__pycache__/
+*.pyc
+
+# 大体积数据与发布物（模型 / 场景 / 影像 / 视频 / 演示 / 压缩包）
+*.glb
+*.fbx
+*.obj
+*.dae
+*.blend
+*.max
+*.aprx
+*.lyrx
+*.lpkx
+*.gdb/
+*.tif
+*.tiff
+*.img
+*.npz
+*.zip
+*.rar
+*.mp4
+*.mov
+*.pptx
+*.pptx~
+_web/

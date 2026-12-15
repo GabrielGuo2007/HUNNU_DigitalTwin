@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ArcGIS defaultAssembly="Campus3D.ProAddin.dll"
+        defaultNamespace="Campus3D.ProAddin"
+        xmlns="http://schemas.esri.com/DADF/Registry"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://schemas.esri.com/DADF/Registry file:///C:\Program Files\ArcGIS\Pro\bin\ArcGIS.Desktop.Framework.xsd">
+
+  <AddInInfo id="{7f3a9c21-5d84-4b6e-9a17-2c8e4f6b1d33}" version="0.1" desktopVersion="3.5" product="ArcGISPro">
+    <Name>Campus3D 校园三维</Name>
+    <Description>校园三维模型批量集成与质检工具</Description>
+    <Image>Images\AddInDesktop32.png</Image>
+    <Author>地理科学学院教务处</Author>
+    <Company>湖南师范大学</Company>
+    <Date>2026-10-26</Date>
+    <Subject>Content</Subject>
+  </AddInInfo>
+
+  <modules>
+    <insertModule id="Campus3D_ProAddin_Module" className="Module1" autoLoad="true" caption="校园三维">
+      <tabs>
+        <tab id="Campus3D_Tab1" caption="校园三维">
+          <group refID="Campus3D_Group_Data" />
+          <group refID="Campus3D_Group_Import" />
+        </tab>
+      </tabs>
+
+      <groups>
+        <group id="Campus3D_Group_Data" caption="模型清单" appearsOnAddInTab="false">
+          <button refID="Campus3D_Btn_Select" size="large" />
+          <button refID="Campus3D_Btn_Validate" size="large" />
+        </group>
+        <group id="Campus3D_Group_Import" caption="场景集成" appearsOnAddInTab="false">
+          <button refID="Campus3D_Btn_Import" size="large" />
+          <button refID="Campus3D_Btn_PointSymbol" size="large" />
+        </group>
+      </groups>
+
+      <controls>
+        <button id="Campus3D_Btn_Select" caption="选择清单"
+                className="SelectManifestButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="选择模型清单">指定 Blender 导出的 manifest.json，读入模型列表与坐标。</tooltip>
+        </button>
+
+        <button id="Campus3D_Btn_Validate" caption="校验清单"
+                className="ValidateManifestButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="清单质检">检查文件是否存在、坐标是否有效、三角面是否超标、编号是否重复。</tooltip>
+        </button>
+
+        <button id="Campus3D_Btn_Import" caption="批量导入"
+                className="ImportModelsButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="导入到当前局部场景">把清单中所有模型建成 3D 对象要素类，写入位置与旋转，并加载为图层。</tooltip>
+        </button>
+
+        <button id="Campus3D_Btn_PointSymbol" caption="点符号导入"
+                className="PointSymbolButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="用点符号显示外部模型">按清单坐标生成点要素，符号设为 3D 模型标记（glTF）。需先在 Blender 导出 GLB。</tooltip>
+        </button>
+      </controls>
+    </insertModule>
+  </modules>
+</ArcGIS>

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "campusName": "湖南师范大学·教务办（贴图版）",
+  "spatialReferenceWkid": 4547,
+  "generatedAt": "2026-11-23T15:15:00",
+  "generatedBy": "手工编写（FBX 贴图版）",
+  "triangleWarningThreshold": 50000,
+  "models": [
+    {
+      "id": "jiaowuban_tex",
+      "name": "教务办（贴图）",
+      "file": "贴图.fbx",
+      "category": "Administration",
+      "x": 395811.689,
+      "y": 3120260.738,
+      "z": 81.2,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "floors": 0,
+      "height": 14.549,
+      "triangleCount": 0,
+      "fileSizeBytes": 63395376,
+      "buildingCode": "JWC",
+      "note": "xy 已含 +1.311/-6.738 的原点补偿；若在 Blender 里把模型原点归零后重新导出，请改回 x=395813 y=3120254"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "campusName": "湖南师范大学",
+  "spatialReferenceWkid": 4547,
+  "generatedAt": "2026-11-04T17:21:32",
+  "generatedBy": "Campus3D BlenderTools",
+  "triangleWarningThreshold": 50000,
+  "models": [
+    {
+      "id": "教务办白模",
+      "name": "教务办白模",
+      "file": "教务办白模.glb",
+      "category": "Administration",
+      "x": 395813.0,
+      "y": 3120254.0,
+      "z": 81.2,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "floors": 0,
+      "height": 14.543,
+      "triangleCount": 867,
+      "fileSizeBytes": 123228,
+      "buildingCode": "",
+      "note": ""
+    }
+  ]
+}

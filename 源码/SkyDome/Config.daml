@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ArcGIS defaultAssembly="SkyDome.ProAddin.dll"
+        defaultNamespace="SkyDome.ProAddin"
+        xmlns="http://schemas.esri.com/DADF/Registry"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://schemas.esri.com/DADF/Registry file:///C:\Program Files\ArcGIS\Pro\bin\ArcGIS.Desktop.Framework.xsd">
+
+  <AddInInfo id="{013e3ae2-63cd-418f-8720-b0c9340af80d}" version="2.5" desktopVersion="3.5">
+    <Name>天球天气</Name>
+    <Description>一键切换天球天气：天球图层 + 太阳光照 + Pro 原生天气特效</Description>
+    <Image>Images\AddInDesktop32.png</Image>
+    <Author>地理科学学院</Author>
+    <Company>湖南师范大学</Company>
+    <Date>2026-11-28</Date>
+    <Subject>Content</Subject>
+  </AddInInfo>
+
+  <modules>
+    <insertModule id="SkyDome_ProAddin_Module" className="Module1" autoLoad="true" caption="天球">
+      <tabs>
+        <tab id="SkyDome_Tab" caption="天球" keytip="Q">
+          <group refID="SkyDome_Group_Weather" />
+          <group refID="SkyDome_Group_Walk" />
+        </tab>
+      </tabs>
+
+      <groups>
+        <group id="SkyDome_Group_Weather" caption="天气" keytip="W" appearsOnAddInTab="false">
+          <button refID="SkyDome_Btn_Pane" size="large" />
+        </group>
+        <group id="SkyDome_Group_Walk" caption="漫游" keytip="R" appearsOnAddInTab="false">
+          <tool refID="SkyDome_Tool_Walk" size="large" />
+          <button refID="SkyDome_Btn_ExitWalk" size="large" />
+        </group>
+      </groups>
+
+      <controls>
+        <button id="SkyDome_Btn_Pane" caption="天气切换" keytip="W"
+                className="ShowWeatherPaneButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="天气切换面板">打开常驻面板，一键切换晴 / 少云 / 多云 / 阴天 / 雾 / 雨。同时改写太阳光照、3D 阴影、大气雾效与 Pro 原生天气特效。</tooltip>
+        </button>
+
+        <button id="SkyDome_Btn_ExitWalk" caption="退出漫游" keytip="X"
+                className="ExitWalkButton" loadOnClick="true"
+                smallImage="Images\AddInDesktop16.png"
+                largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="退出第一人称漫游">结束漫游并切回「浏览」工具，键盘控制权交还 Pro。漫游中按 Esc 也可以退出。</tooltip>
+        </button>
+
+        <tool id="SkyDome_Tool_Walk" caption="第一人称" keytip="R"
+              className="FirstPersonTool"
+              smallImage="Images\AddInDesktop16.png"
+              largeImage="Images\AddInDesktop32.png">
+          <tooltip heading="第一人称漫游">激活后：按住鼠标左键 = 一直往前走（不依赖键盘焦点）。也想用键盘时，先在地图上点一下让视图拿到焦点，然后 W/S 前后、A/D 左右平移、←/→ 转头、↑/↓ 抬低头、Shift 奔跑、Q/E 抬高降低视点。按 Esc 退出。</tooltip>
+        </tool>
+      </controls>
+
+      <dockPanes>
+        <dockPane id="SkyDome_DockPane_Weather" caption="天球天气" className="WeatherPane"
+                  dock="group" dockWith="esri_mapping_mapPane">
+          <content className="WeatherPaneView" />
+        </dockPane>
+      </dockPanes>
+    </insertModule>
+  </modules>
+</ArcGIS>
