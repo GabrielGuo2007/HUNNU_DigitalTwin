@@ -61,8 +61,22 @@
 
 ## 大文件的处理
 
-模型（GLB）、场景（.aprx / .gdb）、影像（.tif）、视频与演示文稿体积大，**不纳入本仓库**
-（见 `.gitignore`）。完整交付包请在 Release 或发布页下载。
+模型（GLB）、场景（.aprx / .gdb）、影像（.tif）、视频、演示文稿、插件安装包等体积大，
+**不纳入本仓库**（见 `.gitignore`），统一放在
+**[Releases · v1.0 全项目交付包](https://github.com/GabrielGuo2007/HUNNU_DigitalTwin/releases/tag/v1.0)**：
+
+| 附件 | 内容 |
+|---|---|
+| `01_全项目成果包_v1.0.zip` | 源码、安装包、天球、局部场景 aprx、模型、工具箱、报告 |
+| `02_插件安装包_esriAddinX.zip` | `Campus3D.ProAddin.esriAddinX` + `SkyDome.ProAddin.esriAddinX` |
+| `03_贴图模型_大件.zip` | 贴图 GLB 与纹理 |
+| `04_局部场景_gdb.zip` | 局部场景 File Geodatabase |
+| `05_答辩素材.zip` | 全部答辩图片与视频 |
+| `06_汇报PPT与操作视频.zip` | 终版汇报 PPT、第一人称漫游、天气切换 |
+| `07_Pro光影数据包.zip` | Pro 光影参数报告、图表、实测证据与数据表 |
+| `08_光影数据交付包_地形日照.zip` | 地形日照分析报告、图表、CSV 与 GeoTIFF |
+
+> 仓库目前为私有，下载附件需要登录 GitHub；如需公开访问，请在 Settings → Change visibility 中改为 Public。
 
 ## 文档
 
