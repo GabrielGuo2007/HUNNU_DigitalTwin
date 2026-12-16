@@ -67,15 +67,16 @@
 
 | 附件 | 内容 |
 |---|---|
-| `01_全项目成果包_v1.0.zip` | 源码、安装包、天球、局部场景 aprx、模型、工具箱、报告 |
-| `02_插件安装包_esriAddinX.zip` | `Campus3D.ProAddin.esriAddinX` + `SkyDome.ProAddin.esriAddinX` |
-| `03_贴图模型_大件.zip` | 贴图 GLB 与纹理 |
-| `04_局部场景_gdb.zip` | 局部场景 File Geodatabase |
-| `05_答辩素材.zip` | 全部答辩图片与视频 |
-| `06_汇报PPT与操作视频.zip` | 终版汇报 PPT、第一人称漫游、天气切换 |
-| `07_Pro光影数据包.zip` | Pro 光影参数报告、图表、实测证据与数据表 |
-| `08_光影数据交付包_地形日照.zip` | 地形日照分析报告、图表、CSV 与 GeoTIFF |
+| `01_AllInOne_Package_v1.0.zip` | 全项目成果包：源码、安装包、天球、局部场景 aprx、模型、工具箱、报告（83.1 MB） |
+| `02_AddIn_Installers.zip` | 插件安装包：`Campus3D.ProAddin.esriAddinX` + `SkyDome.ProAddin.esriAddinX`（0.1 MB） |
+| `03_TexturedModels_GLB.zip` | 贴图 GLB 与纹理（98.5 MB） |
+| `04_LocalScene_GDB.zip` | 局部场景 File Geodatabase（165.1 MB） |
+| `05_Defense_Materials.zip` | 全部答辩图片与视频（142.1 MB） |
+| `06_Presentation_and_Videos.zip` | 终版汇报 PPT、第一人称漫游、天气切换（153.5 MB） |
+| `07_Pro_Lighting_Data.zip` | Pro 光影参数报告、图表、实测证据与数据表（15.5 MB） |
+| `08_Terrain_Solar_Analysis.zip` | 地形日照分析报告、图表、CSV 与 GeoTIFF（8.2 MB） |
 
+> 附件名用英文是为了避免 GitHub 把中文替换成 `.`；压缩包内目录与文件名保持中文。
 > 仓库目前为私有，下载附件需要登录 GitHub；如需公开访问，请在 Settings → Change visibility 中改为 Public。
 
 ## 文档
